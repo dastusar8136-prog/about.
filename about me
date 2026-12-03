@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tusar Das</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 24px;
+            max-width: 720px;
+            width: 100%;
+            padding: 48px 40px;
+            text-align: center;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .photo-wrapper {
+            width: 170px;
+            height: 170px;
+            margin: 0 auto 28px;
+            border-radius: 50%;
+            padding: 5px;
+            background: linear-gradient(135deg, #38bdf8, #818cf8);
+            box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+        }
+
+        .profile-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+            border-radius: 50%;
+            background-color: #ffffff;
+            display: block;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 24px;
+            background: linear-gradient(to right, #ffffff, #cbd5e1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .story {
+            font-size: 1.125rem;
+            line-height: 1.85;
+            color: #cbd5e1;
+            text-align: justify;
+            font-weight: 400;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 36px 24px;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            .story {
+                font-size: 1rem;
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="card">
+        <div class="photo-wrapper">
+            <img src="Passport size photo .jpg" alt="Tusar Das" class="profile-photo">
+        </div>
+        
+        <h1>Tusar Das</h1>
+        
+        <p class="story">
+            Hailing from Hailakandi, Assam, Tusar Das is a testament to the power of curiosity, discipline, and service to society. Currently pursuing his Master of Science in Physics, he balances the rigor of scientific inquiry with a deep commitment to community upliftment—a dedication that earned him the prestigious NSS State Award in Guwahati following two impactful years of volunteering with the National Service Scheme at Srikishan Sarda College. Beyond academics and social service, Tusar is a self-driven builder and creator, developing practical software solutions like Earthcap and mobile commerce platforms with Flutter and Node.js, exploring agro-rural innovation alongside IIT Guwahati, and sharing traditional Bengali rhythms and music through his channel, The Rock Vault. Grounded in the values instilled by his family, his journey reflects a relentless drive to learn, create, and leave a meaningful mark wherever he goes.
+        </p>
+    </main>
+
+</body>
+</html>
